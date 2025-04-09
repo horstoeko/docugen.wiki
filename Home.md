@@ -1,1 +1,1 @@
-Welcome to the docugen wiki!
+Create simple documentation in Markdown, HTML or PDF format or generate sample code. The documentation is defined via a JSON file. Repeating elements, repeating text, etc. can be stored and assembled into complete documentation
