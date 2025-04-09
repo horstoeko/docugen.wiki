@@ -7,12 +7,12 @@
 
 ### Configuration
 
-- [DocGeneratorConfig](https://github.com/horstoeko/zugferdmail/wiki/Class-DocGeneratorConfig)
+- [DocGeneratorConfig](https://github.com/horstoeko/docugen/wiki/Class-DocGeneratorConfig)
 
 ### Generator
 
-- [DocGenerator](https://github.com/horstoeko/zugferdmail/wiki/Class-DocGenerator)
+- [DocGenerator](https://github.com/horstoeko/docugen/wiki/Class-DocGenerator)
 
 ### Console
 
-- [DocGeneratorMakeConsoleCommand](https://github.com/horstoeko/zugferdmail/wiki/Class-DocGeneratorMakeConsoleCommand)
+- [DocGeneratorMakeConsoleCommand](https://github.com/horstoeko/docugen/wiki/Class-DocGeneratorMakeConsoleCommand)
